@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24251d">
+  <link id="house-icon" rel="icon" type="image/svg+xml" href="assets/auren.svg">
+  <title>AUREN — The Maison</title>
+  <link rel="preload" as="image" href="assets/garden.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="maison.js"></script>
+</head>
+<body>
+  <a class="skip" href="#collection">Skip to collection</a>
+  <main>
+    <section id="maison" aria-label="The world of AUREN">
+      <div class="stage">
+        <div class="garden-layer">
+          <video muted playsinline preload="none" poster="assets/garden.png" aria-hidden="true" data-src="assets/maison.mp4"></video>
+          <img class="opening-image" src="assets/garden.png" alt="">
+        </div>
+        <div class="shade"></div>
+        <header class="opening">
+          <a class="brand" href="#maison" aria-label="AUREN home">AUREN</a>
+          <nav aria-label="Primary"><a class="current" href="#maison">Maison</a><a href="#collection">Collection</a></nav>
+          <button class="menu-button" aria-expanded="false" aria-controls="menu"><span>Menu</span><i></i></button>
+        </header>
+        <div class="center opening">
+          <div class="crest" aria-hidden="true"><span>✧</span><i>A</i></div>
+          <h1>AUREN</h1>
+          <p>Classic roots. Modern attitude.</p>
+          <a class="cta" href="#collection">Explore Collection <span aria-hidden="true">⟶</span></a>
+        </div>
+        <div class="caption" aria-hidden="true"></div>
+        <a class="cta finale" href="#collection" inert>Explore the Collection <span aria-hidden="true">⟶</span></a>
+        <div class="bottom">
+          <div class="plate"><small>Maison Auren</small><span id="location">The Garden</span></div>
+          <button class="scroll-cue opening" aria-label="Scroll to enter the film"><span>Scroll to explore</span><i></i></button>
+          <div class="chapter" aria-label="Scene progress"><div><b>01</b><em>/</em>06</div><div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
+      </div>
+    </section>
+    <section id="collection" tabindex="-1">
+      <div class="collection-stage">
+      <div class="section-heading"><div><small>Auren · Lookbook</small><h2>The Collection</h2></div><a href="#maison">Back to Maison ↑</a></div>
+      <div class="looks">
+        <figure><div class="look-frame"><img loading="lazy" src="assets/look-1.webp" alt="Sculptural figure in a rose-pink tailored suit"></div><figcaption><small>Look I</small>Garden Tailoring</figcaption></figure>
+        <figure><div class="look-frame"><img loading="lazy" src="assets/saffron-suiting.webp" alt="Seated marble figure in a saffron suit and white sneakers"></div><figcaption><small>Look II</small>Saffron Suiting</figcaption></figure>
+        <figure><div class="look-frame"><img loading="lazy" src="assets/citrus-study.webp" alt="Classical figure in a pale shaggy jacket and orange sneakers against coral"></div><figcaption><small>Look III</small>Citrus Study</figcaption></figure>
+        <figure><div class="look-frame"><img loading="lazy" src="assets/look-2.webp" alt="Seated classical figure in deep green velvet"></div><figcaption><small>Look IV</small>Velvet Study</figcaption></figure>
+        <figure><div class="look-frame"><img loading="lazy" src="assets/look-3.webp" alt="Marble figure wearing a textured pink coat"></div><figcaption><small>Look V</small>The Rose Coat</figcaption></figure>
+      </div>
+      </div>
+    </section>
+    <section class="editorial-note" id="past-meets-present">
+      <h2>Past meets present</h2>
+      <p>A carved profile, a rose-tinted lens. A change of detail brings the figure into our time.</p>
+    </section>
+    <section id="portrait-study" aria-labelledby="portrait-title">
+      <div class="portrait-stage">
+        <div class="portrait-window">
+          <img loading="lazy" src="assets/portrait-study.png" alt="Classical statue in rose-tinted sunglasses, gold headphones, and a pink coat beneath a sunlit colonnade.">
+        </div>
+        <div class="portrait-labels" aria-hidden="true">
+          <div><small>Maison Auren</small><i>Portrait study</i></div>
+          <div><small>Detail</small><i>Rose &amp; marble</i></div>
+        </div>
+        <div class="portrait-copy">
+          <h2 id="portrait-title">The art of<br><i>being seen.</i></h2>
+          <p>Classical form finds a new silhouette in modern streetwear.</p>
+          <a class="cta" href="#collection">Explore the Collection <span aria-hidden="true">⟶</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="editorial-note" id="philosophy">
+      <h2>The Philosophy</h2>
+      <p>We take our cue from the sculptor. A shoulder, a fold, the weight of a sleeve — each gives a garment its character.</p>
+    </section>
+  </main>
+  <audio id="house-music" src="assets/auren-nocturne.wav" loop preload="none"></audio>
+  <button class="sound-toggle" type="button" aria-label="Background music" aria-pressed="false">
+    <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="sound-state" aria-hidden="true">Sound off</span>
+  </button>
+  <span class="sound-message" role="status"></span>
+  <dialog id="menu"><div class="menu-top"><span class="brand">AUREN</span><button class="close">Close ×</button></div><nav aria-label="Menu"><a href="#maison">The Maison</a><a href="#collection">The Collection</a></nav></dialog>
+</body>
+</html>
